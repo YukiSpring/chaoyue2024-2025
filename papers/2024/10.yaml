@@ -242,7 +242,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $\boldsymbol{\alpha},\boldsymbol{\beta}$ 为 3 维单位向量，且 $[\boldsymbol{\alpha},\boldsymbol{\beta}]=0,A=\boldsymbol{\beta}\boldsymbol{\alpha}^{\mathrm{T}}+\boldsymbol{\alpha}\boldsymbol{\beta}^{\mathrm{T}}+\lambda E$，$E$ 为 3 阶单位矩阵，$\lambda$ 为实数，若 $A$ 为正定矩阵，则 $\lambda$ 的取值范围为 $\ExamBlank$。
+      设 $\boldsymbol{\alpha},\boldsymbol{\beta}$ 为 3 维单位列向量，且 $[\boldsymbol{\alpha},\boldsymbol{\beta}]=0,A=\boldsymbol{\beta}\boldsymbol{\alpha}^{\mathrm{T}}+\boldsymbol{\alpha}\boldsymbol{\beta}^{\mathrm{T}}+\lambda E$，$E$ 为 3 阶单位矩阵，$\lambda$ 为实数，若 $A$ 为正定矩阵，则 $\lambda$ 的取值范围为 $\ExamBlank$。
 - number: 16
   section: fill
   points: 5

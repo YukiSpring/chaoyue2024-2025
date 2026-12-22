@@ -246,7 +246,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $A=\begin{pmatrix}1&2&1\\0&5&0\end{pmatrix}$，$B$ 为 $3\times2$ 矩阵，已知 $AB=E$，则 $B=$\ExamBlank。
+      设 $A=\begin{pmatrix}1&2&1\\2&5&0\end{pmatrix}$，$B$ 为 $3\times2$ 矩阵，已知 $AB=E$，则 $B=$\ExamBlank。
 - number: 16
   section: fill
   points: 5

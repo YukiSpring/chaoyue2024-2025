@@ -216,7 +216,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设函数 $x=x(t)$ 由方程 $t\cos x+x=0$ 确定，$y=y(x)$ 由 $e^{y-2}-xy=1$ 确定，则 $\left.\dfrac{\mathrm{d}y}{\mathrm{d}t}\right|_{t=0}=$\ExamBlank。
+      设函数 $x=x(t)$ 由方程 $t\cos x+x=0$ 确定，$y=y(x)$ 由 $e^{y-2}-xy=1(y>0)$ 确定，则 $\left.\dfrac{\mathrm{d}y}{\mathrm{d}t}\right|_{t=0}=$\ExamBlank。
 - number: 12
   section: fill
   points: 5

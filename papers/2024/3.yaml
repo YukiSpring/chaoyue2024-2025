@@ -153,7 +153,7 @@ questions:
   choices:
   - label: A
     text: |-
-      $F(x)=\begin{cases}0,&x\leq 1,\\\dfrac{x+3}{12},&1<x<5,\\1,&x\geq5,\end{cases}$
+      $F(x)=\begin{cases}0,&x\leq 1,\\\dfrac{15x+33}{144},&1<x<5,\\1,&x\geq5,\end{cases}$
     figures: []
   - label: B
     text: |-

@@ -272,7 +272,7 @@ questions:
   points: 12
   stem:
     text: |-
-      设 $L$ 为 $y^2+z^2=1$ 与 $x-y+z=0$ 的交线，并取逆时针方向，计算曲线积分 $I=\oint_Lx^2y^3\,\mathrm{d}x+(x^2+z^2)\,\mathrm{d}y+(x^2+2y)\,\mathrm{d}z$。
+      设 $L$ 为 $y^2+z^2=1$ 与 $x-y+z=0$ 的交线，从 $x$ 轴正半轴看向时曲线为逆时针方向，计算曲线积分 $I=\oint_Lx^2y^3\,\mathrm{d}x+(x^2+z^2)\,\mathrm{d}y+(x^2+2y)\,\mathrm{d}z$。
 - number: 20
   section: solution
   points: 12

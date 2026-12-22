@@ -8,10 +8,13 @@
 *.synctex.gz
 *.xdv
 
-# 本地参考扫描件（不上传 GitHub）
+# 本地参考扫描件与 MinerU 识别稿（不上传 GitHub）
 24合工大超越卷-数一试题册.pdf
+24超越数一答案.pdf
 25合工大超越十套卷-数一扫描件.pdf
+25超越数一答案.pdf
 超越直航官方勘误（2024-2025）.pdf
+MinerU_markdown_*.md
 
 # 编辑器与系统文件
 .DS_Store

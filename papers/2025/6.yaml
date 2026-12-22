@@ -70,7 +70,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设函数 $f(x)$ 在 $[a,b]$ 上可导，$f'(x)>0$ 且 $f'(x)$ 在 $[a,b]$ 上单调递增，则下列关系式正确的是\ExamSelection。
+      设函数 $f(x)$ 在 $[a,b]$（$a+b\geq 0$）上可导，$f'(x)>0$ 且 $f'(x)$ 在 $[a,b]$ 上单调递增，则下列关系式正确的是\ExamSelection。
   choices:
   - label: A
     text: |-

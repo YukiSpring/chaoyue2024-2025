@@ -267,7 +267,7 @@ questions:
   points: 12
   stem:
     text: |-
-      计算曲面积分 $I=\iint_{\Sigma}x^2\,\mathrm{d}y\,\mathrm{d}z+y^2\,\mathrm{d}z\,\mathrm{d}x+z^2\,\mathrm{d}x\,\mathrm{d}y$，其中 $\Sigma:(x-1)^2+(y-1)^2+\dfrac{z^2}{4}=1\ (y\geq1)$，取外侧。
+      计算曲面积分 $I=\iint_{\Sigma}x^2\,\mathrm{d}y\,\mathrm{d}z+y^2\,\mathrm{d}z\,\mathrm{d}x+z^2\,\mathrm{d}x\,\mathrm{d}y$，其中 $\Sigma:(x-1)^2+(y-1)^2+\dfrac{z^2}{4}=1\ (y\geq1)$，取右侧。
 - number: 20
   section: solution
   points: 12
