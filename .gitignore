@@ -1,35 +1,4 @@
-# ------------------------------------------------------------
-# 题库三层资源（见 docs/GIT-DATA.md）
-# 权威文本（papers/、registry.json、release.json、index/）入库跟踪
-# 来源 PDF、页面图与运行日志不上传 GitHub
-# ------------------------------------------------------------
-.npee-math-papers/sources/
-.npee-math-papers/captures/
-.npee-math-papers/logs/
-
-# 仅跟踪 24、25 年超越数学一（其余套卷保留在本地，不上传）
-.npee-math-papers/papers/*
-!.npee-math-papers/papers/chaoyue10-2024-math1/
-!.npee-math-papers/papers/chaoyue10-2025-math1/
-
-# 编译与构建产物
-/build/
-/dist/
-npee_math_papers/frontend/build/
-npee_math_papers/frontend/dist/
-npee_math_papers/frontend/node_modules/
-npee_math_papers/frontend/*.tsbuildinfo
-
-# Python 缓存与虚拟环境
-__pycache__/
-*.py[cod]
-*$py.class
-.venv/
-venv/
-.pytest_cache/
-*.egg-info/
-
-# LaTeX 临时文件
+# LaTeX 编译临时文件
 *.aux
 *.log
 *.out
@@ -37,11 +6,7 @@ venv/
 *.fls
 *.fdb_latexmk
 *.synctex.gz
-
-# 环境变量与本地密钥
-.env
-.env.*
-!.env.example
+*.xdv
 
 # 编辑器与系统文件
 .DS_Store

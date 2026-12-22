@@ -1,1 +1,0 @@
-"""NPEE application API package."""

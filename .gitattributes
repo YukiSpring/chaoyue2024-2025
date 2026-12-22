@@ -1,9 +1,6 @@
-# 统一文本换行符为 LF，确保 YAML 题库字节级可复现
+# 统一文本换行符为 LF
 * text=auto eol=lf
 
-# Windows 批处理脚本保持 CRLF
-*.bat text eol=crlf
-
-# 二进制文件与大文件 LFS 规则（sources/ 与 captures/ 默认被 .gitignore 忽略）
-*.pdf binary filter=lfs diff=lfs merge=lfs -text
-*.png binary filter=lfs diff=lfs merge=lfs -text
+# PDF 按普通二进制管理（文件较小，仅 ~300 KB，方便 GitHub 直接预览下载）
+*.pdf binary
+*.png binary
