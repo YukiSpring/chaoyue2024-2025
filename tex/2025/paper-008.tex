@@ -12,7 +12,7 @@
 \end{ExamChoiceQuestion}
 
 \begin{ExamChoiceQuestion}[id=p008-q3,points=5,show-points=false]
-设 $L:x^2+y^2=a^2$（$a>0$），取逆时针方向，$f(x,y)$ 具有二阶连续偏导数，且 $\dfrac{\partial^2f}{\partial x^2}+\dfrac{\partial^2f}{\partial y^2}=e^{x^2-y^2}$，则 $\oint_L\left(x^2+y^2\right)\left(\dfrac{\partial f}{\partial x}\,\mathrm{d}y-\dfrac{\partial f}{\partial y}\,\mathrm{d}x\right)=$\ExamSelection。
+设 $L:x^2+y^2=a^2$（$a>0$），取逆时针方向，$f(x,y)$ 具有二阶连续偏导数，且 $\dfrac{\partial^2f}{\partial x^2}+\dfrac{\partial^2f}{\partial y^2}=e^{-x^2-y^2}$，则 $\oint_L\left(x^2+y^2\right)\left(\dfrac{\partial f}{\partial x}\,\mathrm{d}y-\dfrac{\partial f}{\partial y}\,\mathrm{d}x\right)=$\ExamSelection。
 \ExamChoices{$\pi a^2$}{$a^2\pi(1-e^{-a^2})$}{$a^2\pi(e^{-a^2}-1)$}{$a^2e^{-a^2}\pi$}
 \end{ExamChoiceQuestion}
 
@@ -37,7 +37,7 @@ $P,Q$ 均为 $3$ 阶矩阵，$P^*$ 为 $P$ 的伴随矩阵，若 $|P|=2$，$|P-2
 \end{ExamChoiceQuestion}
 
 \begin{ExamChoiceQuestion}[id=p008-q8,points=5,show-points=false]
-设随机事件 $A,B,C$，$P(BC)>0$ 且 $P(B)<1$，则下列 3 个命题正确的个数为\ExamSelection。\NPEEQuestionContinuation \ExamStatementMarker{1}若 $P(A\mid B)>P(A)$，$P(B\mid C)>P(B)$，则必有 $P(A\mid C)>P(A)$；\NPEEQuestionContinuation \ExamStatementMarker{2}若 $P(A\mid\overline{B})>P(A)$，$P(A\mid\overline{C})>P(A)$，则必有 $P(A\mid BC)>P(A)$；\NPEEQuestionContinuation \ExamStatementMarker{3}若 $P(A)>P(A\mid B)$，则必有 $P(A)<P(A\mid\overline{B})$。
+设随机事件 $A,B,C$，$P(BC)>0$ 且 $P(B)<1$，则下列 3 个命题正确的个数为\ExamSelection。\NPEEQuestionContinuation \ExamStatementMarker{1}若 $P(A\mid B)>P(A)$，$P(B\mid C)>P(B)$，则必有 $P(A\mid C)>P(A)$；\NPEEQuestionContinuation \ExamStatementMarker{2}若 $P(A\mid B)>P(A)$，$P(A\mid C)>P(A)$，则必有 $P(A\mid BC)>P(A)$；\NPEEQuestionContinuation \ExamStatementMarker{3}若 $P(A)>P(A\mid B)$，则必有 $P(A)<P(A\mid\overline{B})$。
 \ExamChoices{$0$}{$1$}{$2$}{$3$}
 \end{ExamChoiceQuestion}
 
@@ -58,7 +58,7 @@ $\lim_{x\to0}\dfrac{\ln(e^x-\sin x)-x}{\arctan(\sqrt{1-x}-1)}=$\ExamBlank。
 \end{ExamFillQuestion}
 
 \begin{ExamFillQuestion}[id=p008-q12,points=5,show-points=false]
-当 $x\geq0,y\geq0$ 时，若恒有 $x^2+y^2\leq ke^{x+y^2}$，则 $k$ 的最小值为\ExamBlank。
+当 $x\geq0,y\geq0$ 时，若恒有 $x^2+y^2\leq ke^{x+y-2}$，则 $k$ 的最小值为\ExamBlank。
 \end{ExamFillQuestion}
 
 \begin{ExamFillQuestion}[id=p008-q13,points=5,show-points=false]
@@ -66,7 +66,7 @@ $\lim_{x\to0}\dfrac{\ln(e^x-\sin x)-x}{\arctan(\sqrt{1-x}-1)}=$\ExamBlank。
 \end{ExamFillQuestion}
 
 \begin{ExamFillQuestion}[id=p008-q14,points=5,show-points=false]
-若函数 $f(x)$ 满足方程 $f(x)=f(\pi-x)$，且 $f(0)=1$，则 $f(x)=$\ExamBlank。
+若函数 $f(x)$ 满足方程 $f'(x)=f(\pi-x)$，且 $f(0)=1$，则 $f(x)=$\ExamBlank。
 \end{ExamFillQuestion}
 
 \begin{ExamFillQuestion}[id=p008-q15,points=5,show-points=false]
@@ -96,7 +96,7 @@ $L$ 为 $x^2+y^2=2x$（$y\geq0$）上从点 $O(0,0)$ 到 $A(2,0)$ 的一段弧�
 \end{ExamSolutionQuestion}
 
 \begin{ExamSolutionQuestion}[id=p008-q21]{12}
-已知二次型 $f(x_1,x_2,x_3)=ax_1^2-(b^2+1)x_2^2+ax_3^2+2x_1x_3$ 经可逆线性变换化为 $g(y_1,y_2,y_3)=(2a^2-1)y_1^2+(a^2+1)y_2^2+(a^2-2)y_3^2-2(a^2+1)y_1y_2-2(a^2-2)y_1y_3$，其中 $a,b$ 为实数。（I）求二次型 $f(x_1,x_2,x_3)$ 的正负惯性指数；（II）当 $b=1$ 时，求正交变换 $x=Py$ 将二次型 $f(x_1,x_2,x_3)$ 化为标准形。
+已知二次型 $f(x_1,x_2,x_3)=ax_1^2-(b^2+1)x_2^2+ax_3^2+2x_1x_3$ 经可逆线性变换化为 $g(y_1,y_2,y_3)=(2a^2-1)y_1^2+(a^2+1)y_2^2+(a^2-2)y_3^2+2(a^2+1)y_1y_2-2(a^2-2)y_1y_3$，其中 $a,b$ 为实数。（I）求二次型 $f(x_1,x_2,x_3)$ 的正负惯性指数；（II）当 $b=1$ 时，求正交变换 $x=Py$ 将二次型 $f(x_1,x_2,x_3)$ 化为标准形。
 \end{ExamSolutionQuestion}
 
 \begin{ExamSolutionQuestion}[id=p008-q22]{12}

@@ -95,19 +95,19 @@ questions:
   choices:
   - label: A
     text: |-
-      $\begin{pmatrix}1\\1\\1\end{pmatrix}$
+      $\begin{pmatrix}1&0&0\\0&1&0\\0&0&1\end{pmatrix}$
     figures: []
   - label: B
     text: |-
-      $\begin{pmatrix}-1\\-1\\-1\end{pmatrix}$
+      $\begin{pmatrix}-1&0&0\\0&-1&0\\0&0&-1\end{pmatrix}$
     figures: []
   - label: C
     text: |-
-      $\begin{pmatrix}-1\\-1\\1\end{pmatrix}$
+      $\begin{pmatrix}-1&0&0\\0&-1&0\\0&0&1\end{pmatrix}$
     figures: []
   - label: D
     text: |-
-      $\begin{pmatrix}-1\\1\\1\end{pmatrix}$
+      $\begin{pmatrix}-1&0&0\\0&1&0\\0&0&1\end{pmatrix}$
     figures: []
 - number: 6
   section: choice
@@ -200,7 +200,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设总体 $X$ 服从参数为 $\lambda(\lambda>0)$ 的泊松分布，$X_1,\cdots,X_n(n\geq2)$ 为来自总体 $X$ 的简单随机样本，$\overline{X}$ 为样本均值，且 $E\left[\sum_{i=1}^n(X_i-\overline{X})^2\right]=1\cdot E(\overline{X})$，则 $P\left\{\sum_{i=1}^nX_i\geq2\right\}=$ $\ExamSelection$。
+      设总体 $X$ 服从参数为 $\lambda(\lambda>0)$ 的泊松分布，$X_1,\cdots,X_n(n\geq2)$ 为来自总体 $X$ 的简单随机样本，$\overline{X}$ 为样本均值，且 $E\left[\sum_{i=1}^n(X_i-\overline{X})^2\right]=1-E(\overline{X})$，则 $P\left\{\sum_{i=1}^nX_i\geq2\right\}=$ $\ExamSelection$。
   choices:
   - label: A
     text: $e^{-1}$
@@ -219,7 +219,7 @@ questions:
   points: 5
   stem:
     text: |-
-      $\lim_{x\to0}(x+\sqrt{1+x^2})^{\dfrac{1}{x^2-1}}=$ $\ExamBlank$。
+      $\lim_{x\to0}(x+\sqrt{1+x^2})^{\dfrac{1}{e^x-1}}=$ $\ExamBlank$。
 - number: 12
   section: fill
   points: 5
@@ -266,7 +266,7 @@ questions:
   points: 12
   stem:
     text: |-
-      设 $f(x)$ 在 $[-a,a]$（$a>0$）上有连续二阶导数，证明：在 $[-a,a]$ 上存在一点 $\xi$，使 $\int_0^a f(x)\,\mathrm{d}x=\dfrac{a^2}{2}[3f(0)-f(-a)]+\dfrac{5}{12}f''(\xi)a^3$。
+      设 $f(x)$ 在 $[-a,a]$（$a>0$）上有连续二阶导数，证明：在 $[-a,a]$ 上存在一点 $\xi$，使 $\int_0^a f(x)\,\mathrm{d}x=\dfrac{a}{2}[3f(0)-f(-a)]+\dfrac{5}{12}f''(\xi)a^3$。
 - number: 20
   section: solution
   points: 12

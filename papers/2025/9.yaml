@@ -31,7 +31,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设函数 $f(x,y)=\begin{cases}1,&0<y\leq x^2\\0,&\text{其他，}\end{cases}$，则下列关于 $f(x,y)$ 在点 $(0,0)$ 的说法正确的有\ExamSelection{}个。\n①连续；\n②偏导数存在；\n③可微；\n④沿任意方向方向导数存在
+      设函数 $f(x,y)=\begin{cases}1,&0<y<x^2\\0,&\text{其他，}\end{cases}$，则下列关于 $f(x,y)$ 在点 $(0,0)$ 的说法正确的有\ExamSelection{}个。\n①连续；\n②偏导数存在；\n③可微；\n④沿任意方向方向导数存在
   choices:
   - label: A
     text: $1$
@@ -240,7 +240,7 @@ questions:
   points: 5
   stem:
     text: |-
-      方程 $\dfrac{\mathrm{d}y}{\mathrm{d}x}-xy=-e^{-\dfrac{x^2}{2}}y^3$ 的通解为\ExamBlank。
+      方程 $\dfrac{\mathrm{d}y}{\mathrm{d}x}-xy=-e^{-x^2}y^3$ 的通解为\ExamBlank。
 - number: 15
   section: fill
   points: 5
@@ -258,7 +258,7 @@ questions:
   points: 10
   stem:
     text: |-
-      设函数 $f(x,y)$ 具有二阶连续偏导数，当 $(x,y)\ne(0,0)$ 时，$f'_x\ne 0$，且 $f\cdot\dfrac{\partial^2f}{\partial x\partial y}=\dfrac{\partial f}{\partial x}\cdot\dfrac{\partial f}{\partial y}$。
+      设函数 $f(x,y)$ 具有二阶连续偏导数，当 $(x,y)\ne(0,0)$ 时，$f\ne 0$，且 $f\cdot\dfrac{\partial^2f}{\partial x\partial y}=\dfrac{\partial f}{\partial x}\cdot\dfrac{\partial f}{\partial y}$。
   subparts:
   - text: |-
       证明 $\dfrac{\partial f}{\partial x}=f\cdot\varphi(x)$；
@@ -281,7 +281,7 @@ questions:
   points: 12
   stem:
     text: |-
-      设曲面 $\Sigma$ 为曲线段 $\begin{cases}z=e^y,\\x=0\end{cases}\,(0\leq y\leq 1)$ 绕 $z$ 轴旋转一周所得。取下侧，计算曲面积分 $I=\iint_{\Sigma}2xzx\,\mathrm{d}y\mathrm{d}z+yz\,\mathrm{d}z\mathrm{d}x+(x^2+z^2)\,\mathrm{d}x\mathrm{d}y$。
+      设曲面 $\Sigma$ 为曲线段 $\begin{cases}z=e^y,\\x=0\end{cases}\,(0\leq y\leq 1)$ 绕 $z$ 轴旋转一周所得。取下侧，计算曲面积分 $I=\iint_{\Sigma}2xz\,\mathrm{d}y\mathrm{d}z+yz\,\mathrm{d}z\mathrm{d}x+(x^2+z^2)\,\mathrm{d}x\mathrm{d}y$。
 - number: 21
   section: solution
   points: 12

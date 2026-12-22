@@ -33,7 +33,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $\Sigma$ 为球面 $x^2+y^2+z^2=2z$ 被抛物面 $x^2+y^2=z$ 所截下的位于抛物面下方的部分，则 $\iint_{\Sigma}(x^3y+2x-z^2)\,\mathrm{d}S=$\ExamSelection。
+      设 $\Sigma$ 为球面 $x^2+y^2+z^2=2z$ 被抛物面 $x^2+y^2=z$ 所截下的位于抛物面下方的部分，则 $\iint_{\Sigma}(x^3y+2z-z^2)\,\mathrm{d}S=$\ExamSelection。
   choices:
   - label: A
     text: |-
@@ -88,7 +88,7 @@ questions:
     figures: []
   - label: C
     text: |-
-      $p\leq-2,q>p$
+      $p<-2,q>p$
     figures: []
   - label: D
     text: $p<-2,q>1+p$

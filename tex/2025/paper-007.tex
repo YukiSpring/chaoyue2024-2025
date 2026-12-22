@@ -2,7 +2,7 @@
 \ExamSection{选择题}
 
 \begin{ExamChoiceQuestion}[id=p007-q1,points=5,show-points=false]
-设 $g(x)=2^{1-x}$，$f(x)=\begin{cases}\dfrac{(x-1)(1-g(x))}{1+g(x)},&x\ne 1,\\0,&x=1,\end{cases}$，则\ExamSelection。
+设 $g(x)=2^{\frac{1}{x-1}}$，$f(x)=\begin{cases}\dfrac{(x-1)(1-g(x))}{1+g(x)},&x\ne 1,\\0,&x=1,\end{cases}$，则\ExamSelection。
 \ExamChoices{$f(x)$ 在 $x=1$ 处不连续}{$f(x)$ 在 $x=1$ 处可导}{$f(x)$ 在 $x=1$ 处取极大值}{$f(x)$ 在 $x=1$ 处取极小值}
 \end{ExamChoiceQuestion}
 
@@ -62,7 +62,7 @@ $\int_0^1\mathrm{d}x\int_0^1\dfrac{1}{1+\max\{x^2,y^2\}}\,\mathrm{d}y=$\ExamSele
 \end{ExamFillQuestion}
 
 \begin{ExamFillQuestion}[id=p007-q13,points=5,show-points=false]
-抛物面 $\Sigma:x=\dfrac{x^2+y^2}{2}\ (0\leq z\leq2)$ 形心的竖坐标 $\bar z=$\ExamBlank。
+抛物面 $\Sigma:z=\dfrac{x^2+y^2}{2}\ (0\leq z\leq2)$ 形心的竖坐标 $\bar z=$\ExamBlank。
 \end{ExamFillQuestion}
 
 \begin{ExamFillQuestion}[id=p007-q14,points=5,show-points=false]
@@ -80,7 +80,7 @@ $\int_0^1\mathrm{d}x\int_0^1\dfrac{1}{1+\max\{x^2,y^2\}}\,\mathrm{d}y=$\ExamSele
 \ExamSectionContinue{解答题}
 
 \begin{ExamSolutionQuestion}[id=p007-q17]{10}
-设 $z=z(x,y)$ 是由方程 $2(x^2-1)y+y^2x^2+z=0$ 确定的隐函数，求 $z(x,y)$ 的极值。
+设 $z=z(x,y)$ 是由方程 $2(x^2-1)y+y^2z^2+z=0$ 确定的隐函数，求 $z(x,y)$ 的极值。
 \end{ExamSolutionQuestion}
 
 \begin{ExamSolutionQuestion}[id=p007-q18]{12}
@@ -92,7 +92,7 @@ $\int_0^1\mathrm{d}x\int_0^1\dfrac{1}{1+\max\{x^2,y^2\}}\,\mathrm{d}y=$\ExamSele
 \end{ExamSolutionQuestion}
 
 \begin{ExamSolutionQuestion}[id=p007-q20]{12}
-设 $S(x)$ 满足微分方程 $S'(x)+S(x)=0$，$S'(0)=-1,S(0)=1$，且 $S(x)$ 的幂级数展开式为 $\sum_{n=0}^{\infty}a_nx^n$。
+设 $S(x)$ 满足微分方程 $S''(x)+S(x)=0$，$S'(0)=-1,S(0)=1$，且 $S(x)$ 的幂级数展开式为 $\sum_{n=0}^{\infty}a_nx^n$。
 \ExamSubpart{p007-q20-s1}求 $S(x)$。
 \ExamSubpart{p007-q20-s2}证明系数 $a_n$ 满足：$a_{n+2}=-\dfrac{a_n}{(n+2)(n+1)}$，且 $a_{2n}+a_{2n+1}=(-1)^n\dfrac{2n}{(2n+1)!}$，$n=0,1,2,\cdots$。
 \end{ExamSolutionQuestion}

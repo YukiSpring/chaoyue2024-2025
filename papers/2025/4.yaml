@@ -52,7 +52,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设曲面 $\Sigma:z=\dfrac{x^2+y^2}{2},(z\leq 1)$，取下侧，$\Sigma_1$ 是 $\Sigma$ 位于第一卦限的部分，则对坐标的曲面积分 $\iint_{\Sigma}yz\,dxdy+xz\,dzdx+z^2\,dxdy$ 化为对面积的曲面积分\ExamSelection。
+      设曲面 $\Sigma:z=\dfrac{x^2+y^2}{2},(z\leq 1)$，取下侧，$\Sigma_1$ 是 $\Sigma$ 位于第一卦限的部分，则对坐标的曲面积分 $\iint_{\Sigma}yz\,dydz+xz\,dzdx+z^2\,dxdy$ 化为对面积的曲面积分\ExamSelection。
   choices:
   - label: A
     text: |-
@@ -132,7 +132,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $A$ 为 $n$ 阶可逆阵，$\lambda=2$ 是 $A^{-1}$ 的特征值，对应的特征向量为 $\alpha$，$\mu$ 是 $A^T$ 的特征值，对应的特征向量为 $\beta$，则必有\ExamSelection。
+      设 $A$ 为 $n$ 阶可逆阵，$\lambda=2$ 是 $A^{-1}$ 的特征值，对应的特征向量为 $\alpha$，$\mu=1$ 是 $A^T$ 的特征值，对应的特征向量为 $\beta$，则必有\ExamSelection。
   choices:
   - label: A
     text: |-
@@ -232,7 +232,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $a_n=\int_n^{n+1}\left[x^{\dfrac{3}{2}}-(x+1)^{\dfrac{3}{2}}\right]dx$，$n=1,2,\cdots$，级数 $\sum_{n=1}^{\infty}a_n$ 的和为 \ExamBlank。
+      设 $a_n=\int_n^{n+1}\left[x^{-\dfrac{3}{2}}-(x+1)^{-\dfrac{3}{2}}\right]dx$，$n=1,2,\cdots$，级数 $\sum_{n=1}^{\infty}a_n$ 的和为 \ExamBlank。
 - number: 14
   section: fill
   points: 5
@@ -280,7 +280,7 @@ questions:
   points: 12
   stem:
     text: |-
-      设 $A=\begin{pmatrix}1&-1&1\\a&4&b\\-3&-3&5\end{pmatrix}$，$|A|=2a$，$\alpha=(1,0,1)^T$ 为 $A^{-1}$ 的特征向量。\n（I）求 $a,b$；\n（II）求可逆矩阵 $P$，使 $P^{-1}AP$ 为对角阵；\n（III）求可逆的实对称阵 $Q$，使 $Q^{-1}AQ=A^T$。
+      设 $A=\begin{pmatrix}1&-1&1\\a&4&b\\-3&-3&5\end{pmatrix}$，$|A|=24$，$\alpha=(1,0,1)^T$ 为 $A^{-1}$ 的特征向量。\n（I）求 $a,b$；\n（II）求可逆矩阵 $P$，使 $P^{-1}AP$ 为对角阵；\n（III）求可逆的实对称阵 $Q$，使 $Q^{-1}AQ=A^T$。
 - number: 22
   section: solution
   points: 12

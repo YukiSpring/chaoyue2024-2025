@@ -52,7 +52,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $L:x^2+y^2=a^2$（$a>0$），取逆时针方向，$f(x,y)$ 具有二阶连续偏导数，且 $\dfrac{\partial^2f}{\partial x^2}+\dfrac{\partial^2f}{\partial y^2}=e^{x^2-y^2}$，则 $\oint_L\left(x^2+y^2\right)\left(\dfrac{\partial f}{\partial x}\,\mathrm{d}y-\dfrac{\partial f}{\partial y}\,\mathrm{d}x\right)=$\ExamSelection。
+      设 $L:x^2+y^2=a^2$（$a>0$），取逆时针方向，$f(x,y)$ 具有二阶连续偏导数，且 $\dfrac{\partial^2f}{\partial x^2}+\dfrac{\partial^2f}{\partial y^2}=e^{-x^2-y^2}$，则 $\oint_L\left(x^2+y^2\right)\left(\dfrac{\partial f}{\partial x}\,\mathrm{d}y-\dfrac{\partial f}{\partial y}\,\mathrm{d}x\right)=$\ExamSelection。
   choices:
   - label: A
     text: |-
@@ -155,7 +155,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设随机事件 $A,B,C$，$P(BC)>0$ 且 $P(B)<1$，则下列 3 个命题正确的个数为\ExamSelection。\n①若 $P(A\mid B)>P(A)$，$P(B\mid C)>P(B)$，则必有 $P(A\mid C)>P(A)$；\n②若 $P(A\mid\overline{B})>P(A)$，$P(A\mid\overline{C})>P(A)$，则必有 $P(A\mid BC)>P(A)$；\n③若 $P(A)>P(A\mid B)$，则必有 $P(A)<P(A\mid\overline{B})$。
+      设随机事件 $A,B,C$，$P(BC)>0$ 且 $P(B)<1$，则下列 3 个命题正确的个数为\ExamSelection。\n①若 $P(A\mid B)>P(A)$，$P(B\mid C)>P(B)$，则必有 $P(A\mid C)>P(A)$；\n②若 $P(A\mid B)>P(A)$，$P(A\mid C)>P(A)$，则必有 $P(A\mid BC)>P(A)$；\n③若 $P(A)>P(A\mid B)$，则必有 $P(A)<P(A\mid\overline{B})$。
   choices:
   - label: A
     text: $0$
@@ -226,7 +226,7 @@ questions:
   points: 5
   stem:
     text: |-
-      当 $x\geq0,y\geq0$ 时，若恒有 $x^2+y^2\leq ke^{x+y^2}$，则 $k$ 的最小值为\ExamBlank。
+      当 $x\geq0,y\geq0$ 时，若恒有 $x^2+y^2\leq ke^{x+y-2}$，则 $k$ 的最小值为\ExamBlank。
 - number: 13
   section: fill
   points: 5
@@ -238,7 +238,7 @@ questions:
   points: 5
   stem:
     text: |-
-      若函数 $f(x)$ 满足方程 $f(x)=f(\pi-x)$，且 $f(0)=1$，则 $f(x)=$\ExamBlank。
+      若函数 $f(x)$ 满足方程 $f'(x)=f(\pi-x)$，且 $f(0)=1$，则 $f(x)=$\ExamBlank。
 - number: 15
   section: fill
   points: 5
@@ -279,7 +279,7 @@ questions:
   section: solution
   points: 12
   stem:
-    text: 已知二次型 $f(x_1,x_2,x_3)=ax_1^2-(b^2+1)x_2^2+ax_3^2+2x_1x_3$ 经可逆线性变换化为 $g(y_1,y_2,y_3)=(2a^2-1)y_1^2+(a^2+1)y_2^2+(a^2-2)y_3^2-2(a^2+1)y_1y_2-2(a^2-2)y_1y_3$，其中 $a,b$ 为实数。（I）求二次型 $f(x_1,x_2,x_3)$ 的正负惯性指数；（II）当 $b=1$ 时，求正交变换 $x=Py$ 将二次型 $f(x_1,x_2,x_3)$ 化为标准形。
+    text: 已知二次型 $f(x_1,x_2,x_3)=ax_1^2-(b^2+1)x_2^2+ax_3^2+2x_1x_3$ 经可逆线性变换化为 $g(y_1,y_2,y_3)=(2a^2-1)y_1^2+(a^2+1)y_2^2+(a^2-2)y_3^2+2(a^2+1)y_1y_2-2(a^2-2)y_1y_3$，其中 $a,b$ 为实数。（I）求二次型 $f(x_1,x_2,x_3)$ 的正负惯性指数；（II）当 $b=1$ 时，求正交变换 $x=Py$ 将二次型 $f(x_1,x_2,x_3)$ 化为标准形。
 - number: 22
   section: solution
   points: 12

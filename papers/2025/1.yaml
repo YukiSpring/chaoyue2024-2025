@@ -75,7 +75,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $M=\int_0^1e^x\mathrm{d}x$，$N=\int_0^{\dfrac{\pi}{2}}e^{\sin x}\mathrm{d}x$，$P=\int_0^{\dfrac{\pi}{4}}e^{\ln\sin x}\mathrm{d}x$，则\ExamSelection
+      设 $M=\int_0^1e^x\mathrm{d}x$，$N=\int_0^{\dfrac{\pi}{2}}e^{\sin x}\mathrm{d}x$，$P=\int_0^{\dfrac{\pi}{4}}e^{\tan x}\mathrm{d}x$，则\ExamSelection
   choices:
   - label: A
     text: $P<M<N$
@@ -137,7 +137,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $P$ 为 3 阶可逆矩阵，且 $P^{\mathrm T}=P$，$P^*$ 为 $P$ 的伴随矩阵，$A$ 为 3 阶实对称矩阵，$x$ 为三维列向量，二次型 $x^{\mathrm T}Ax$ 经变换 $x=Py$ 化为二次型 $y^{\mathrm T}By$，则 $A,B$ 的关系为\ExamSelection
+      设 $P$ 为 3 阶可逆矩阵，且 $P^{\mathrm T}=P^*$，$P^*$ 为 $P$ 的伴随矩阵，$A$ 为 3 阶实对称矩阵，$x$ 为三维列向量，二次型 $x^{\mathrm T}Ax$ 经变换 $x=Py$ 化为二次型 $y^{\mathrm T}By$，则 $A,B$ 的关系为\ExamSelection
   choices:
   - label: A
     text: 等价、相似、且合同
@@ -202,7 +202,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $X$ 为来自总体 $X\sim N(\mu,\sigma^2)$（$\sigma^2$ 已知）的一个容量为 $n$ 的简单随机样本的样本均值，若已知在置信水平 $1-2\alpha$ 下的置信区间的长度为 2，则在显著性水平 $\alpha$ 下，对于假设检验问题 $H_0:\mu\geq1,H_1:\mu<1$，若检验结果拒绝 $H_0$，则应有\ExamSelection
+      设 $\overline{X}$ 为来自总体 $X\sim N(\mu,\sigma^2)$（$\sigma^2$ 已知）的一个容量为 $n$ 的简单随机样本的样本均值，若已知在置信水平 $1-2\alpha$ 下的置信区间的长度为 2，则在显著性水平 $\alpha$ 下，对于假设检验问题 $H_0:\mu\geq1,H_1:\mu<1$，若检验结果拒绝 $H_0$，则应有\ExamSelection
   choices:
   - label: A
     text: |-
@@ -243,7 +243,7 @@ questions:
   points: 5
   stem:
     text: |-
-      微分方程 $y''-2y'-3y=e^{3x}$ 满足 $y(0)=-\dfrac{1}{36},y'(0)=0,y''(0)=\dfrac{1}{4}$ 的特解为\ExamBlank
+      微分方程 $y'''-2y''-3y'=e^{3x}$ 满足 $y(0)=-\dfrac{1}{36},y'(0)=0,y''(0)=\dfrac{1}{4}$ 的特解为\ExamBlank
 - number: 15
   section: fill
   points: 5
@@ -260,7 +260,7 @@ questions:
   section: solution
   points: 10
   stem:
-    text: 求二元函数 $f(x,y)=(x^2+y^2)e^{-(x^2+y^2)}$ 的极值。
+    text: 求二元函数 $f(x,y)=(x^2+y^2)e^{-(x^2+2y^2)}$ 的极值。
 - number: 18
   section: solution
   points: 12
