@@ -10,7 +10,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设函数 $f(x)=1+2x^2+o(x^2),x\in\mathring{U}(0,\delta)$，且 $f(0)=1$，则下列命题：\n① $f'(x)=4x+o(x),x\in\mathring{U}(0,\delta)$；\n② $f'(0)=0$；\n③ $f''(0)=4$；\n④ $f(x)$ 在 $(-\delta,\delta)$ 内为凸函数。\n正确的个数是\ExamSelection
+      设函数 $f(x)=1+2x^2+o(x^2),x\in\mathring{U}(0,\delta)$，且 $f(0)=1$，则下列命题：\n① $f'(x)=4x+o(x),x\in\mathring{U}(0,\delta)$；\n② $f'(0)=0$；\n③ $f''(0)=4$；\n④ $f(x)$ 在 $(-\delta,\delta)$ 内为凹函数。\n正确的个数是\ExamSelection
   choices:
   - label: A
     text: '1'
@@ -75,7 +75,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设曲线 $L:y=\cos x$，$L_1$ 与 $L_2$ 分别为 $L$ 上点 $(-\dfrac\pi2,0)$ 与 $(\dfrac\pi2,0)$ 处的切线，若函数 $f(x,y)$ 在 $L,L_1$ 与 $L_2$ 所围闭区域 $D$ 上连续，则下列等式成立的有：\n① $\iint_Df(x,y)\,\mathrm d\sigma=\int_{-\pi/2}^{\pi/2}\mathrm dx\int_{\cos x}^{\pi/2}f(x,y)\,\mathrm dy$；\n② $\iint_Df(x,y)\,\mathrm d\sigma=\int_0^{\pi/2}\mathrm dy\int_{-\pi/2}^{\pi/2-y}f(x,y)\,\mathrm dx$；\n③ $\iint_Df(x,y)\,\mathrm d\sigma=2\left[\int_0^1\mathrm dy\int_{\arccos y}^{\pi/2-y}f(x,y)\,\mathrm dx+\int_1^{\pi/2}\mathrm dy\int_{-\pi/2}^{\pi/2-y}f(x,y)\,\mathrm dx\right]$；\n④ $\iint_Df(x,y)\,\mathrm d\sigma=\int_{-\pi/2}^0\mathrm dx\int_{\cos x}^{\pi/2+x}f(x,y)\,\mathrm dy+\int_0^{\pi/2}\mathrm dx\int_{\cos x}^{\pi/2-x}f(x,y)\,\mathrm dy$\ExamSelection。
+      设曲线 $L:y=\cos x$，$L_1$ 与 $L_2$ 分别为 $L$ 上点 $(-\dfrac\pi2,0)$ 与 $(\dfrac\pi2,0)$ 处的切线，若函数 $f(x,y)$ 在 $L,L_1$ 与 $L_2$ 所围闭区域 $D$ 上连续，则下列等式成立的有：\n① $\iint_Df(x,y)\,\mathrm d\sigma=\int_{-\frac{\pi}{2}}^{\frac{\pi}{2}}\mathrm dx\int_{\cos x}^{\frac{\pi}{2}}f(x,y)\,\mathrm dy$；\n② $\iint_Df(x,y)\,\mathrm d\sigma=\int_0^{\frac{\pi}{2}}\mathrm dy\int_{y-\frac{\pi}{2}}^{\frac{\pi}{2}-y}f(x,y)\,\mathrm dx$；\n③ $\iint_Df(x,y)\,\mathrm d\sigma=2\int_0^1\mathrm dy\int_{\arccos y}^{\frac{\pi}{2}-y}f(x,y)\,\mathrm dx+\int_1^{\frac{\pi}{2}}\mathrm dy\int_{y-\frac{\pi}{2}}^{\frac{\pi}{2}-y}f(x,y)\,\mathrm dx$；\n④ $\iint_Df(x,y)\,\mathrm d\sigma=\int_{-\frac{\pi}{2}}^0\mathrm dx\int_{\cos x}^{\frac{\pi}{2}+x}f(x,y)\,\mathrm dy+\int_0^{\frac{\pi}{2}}\mathrm dx\int_{\cos x}^{\frac{\pi}{2}-x}f(x,y)\,\mathrm dy$\ExamSelection。
   choices:
   - label: A
     text: '1'
@@ -224,13 +224,13 @@ questions:
   points: 5
   stem:
     text: |-
-      计算 $\int_0^\pi\left|x-\dfrac\pi2\right|\cos^3x+\cos^5x\,\mathrm dx$\ExamBlank
+      计算 $\int_0^\pi\left|x-\dfrac\pi2\right|[\cos^3x+\cos^4x]\,\mathrm dx$\ExamBlank
 - number: 13
   section: fill
   points: 5
   stem:
     text: |-
-      极限 $\lim_{r\to0^+}\dfrac1{r^3}\int_0^{\pi/4}\mathrm d\theta\int_0^{\cos\theta}r\ln(1+\tan(r\sin\theta))\,\mathrm dr$\ExamBlank
+      极限 $\lim_{t\to0^+}\dfrac1{t^3}\int_0^{\frac{\pi}{4}}\mathrm d\theta\int_0^{\frac{t}{\cos\theta}}r\ln(1+\tan(r\sin\theta))\,\mathrm dr$\ExamBlank
 - number: 14
   section: fill
   points: 5
@@ -280,7 +280,7 @@ questions:
   subparts:
   - text: 设函数 $f(x)$ 在点 $x_0$ 处二阶可导，且 $f'(x_0)=0,f''(x_0)>0$，证明 $x_0$ 是函数 $f(x)$ 的极小值点；
   - text: |-
-      设函数 $f(x)$ 满足 $f'(x)+xf''(x)=(x+1)\ln^2(x+1)-x^2$，若 $x_0>0$ 是函数 $f(x)$ 的驻点，证明 $x_0$ 是函数 $f(x)$ 的极小值点。
+      设函数 $f(x)$ 满足 $f''(x)+xf'(x)=x^2-(x+1)\ln^2(x+1)$，若 $x_0>0$ 是函数 $f(x)$ 的驻点，证明 $x_0$ 是函数 $f(x)$ 的极小值点。
 - number: 21
   section: solution
   points: 12
@@ -302,4 +302,4 @@ questions:
   - text: 判断 $X,Y$ 是否独立，是否相关，并给出理由；
   - text: |-
       求随机变量 $U=\dfrac{YZ}{X}$ 的密度函数 $f_U(u)$。
-content_hash: 3967973b2f777b200f7e57c3aafac7349c8c9549b648f3618c4290134450b13c
+content_hash: 378447603283998ce184bffdedfb1725371482d099a1b9ed4fcaad4922f9b907

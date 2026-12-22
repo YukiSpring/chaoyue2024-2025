@@ -252,7 +252,7 @@ questions:
   points: 10
   stem:
     text: |-
-      设连续奇函数 $f(x)$ 满足方程 $f(x)=f(\dfrac{x}{2})+\ln\cos\dfrac{x}{2}$，$-\pi<x<\pi$。
+      设连续函数 $f(x)$ 满足方程 $f(x)=f(\dfrac{x}{2})+\ln\cos\dfrac{x}{2}$，$-\pi<x<\pi$，且 $f(0)=0$。
   subparts:
   - text: 求 $f(x)$ 的表达式；
   - text: |-
@@ -278,7 +278,7 @@ questions:
   - text: |-
       存在 $\xi\in(0,1)$，使 $f'(\xi)=1$；
   - text: |-
-      存在 $\eta\in(0,1)$，使 $f''(\eta)+f'(\eta)=1$。
+      存在 $\eta\in(0,1)$，使 $\eta f''(\eta)+f'(\eta)=1$。
 - number: 21
   section: solution
   points: 12
@@ -302,4 +302,4 @@ questions:
   - text: |-
       协方差 $\operatorname{Cov}(U,V)$；
   - text: 判断 $U$ 和 $V$ 的独立性，并说明理由。
-content_hash: 77f3229f7dba1bfbac4ee4e658c2c80f33e5104b06c28b6a65183e159f35fad4
+content_hash: af12903004019d8b5cf7542563ee70b1fcb09637ca7fbc8a257b4b6a2ef937d9

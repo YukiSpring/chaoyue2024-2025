@@ -67,7 +67,7 @@ questions:
   points: 5
   stem:
     text: |-
-      对于方程 $e^x+xyz+x+\cos x=2$，在点 $(0,1,0)$ 的某一邻域内，下列结论正确的是\ExamSelection。
+      对于方程 $e^z+xyz+x+\cos x=2$，在点 $(0,1,0)$ 的某一邻域内，下列结论正确的是\ExamSelection。
   choices:
   - label: A
     text: 由方程可确定两个具有连续偏导数的隐函数 $x=x(y,z)$ 和 $y=y(x,z)$
@@ -290,4 +290,4 @@ questions:
   - text: 求 $a$ 与 $b$ 的极大似然估计值；
   - text: |-
       设 $Y=e^X$，求 $\mathrm{P}\{Y<2\}$ 的极大似然估计值。
-content_hash: 5d761c55afdeaa6f7f41a193994cc428ffe2669e190f0885dbbbd4b2a62e854e
+content_hash: 6b543c52801d56cfea2a2b3c59f533a4b046329af774645cb8e4c93733467f2f

@@ -4,7 +4,7 @@ paper:
   year: 2024
   subject: math1
   paper_no: 5
-content_hash: 50f13afe90264121e6269c5ad103fb45c285d616c39274dea8cc6e19d4431080
+content_hash: 834658e9886f0ce2eaa48c23d63af018e63e54bc2af715fc9c2c46720ecba15c
 questions:
 - number: 1
   section: choice
@@ -26,7 +26,7 @@ questions:
     figures: []
   - label: D
     text: |-
-      若 $\lim_{x\to 0}\dfrac{f'(x)}{\sin x}=1$，则 $(0,f(0))$ 为 $f(x)$ 的拐点
+      若 $\lim_{x\to 0}\dfrac{f''(x)}{\sin x}=1$，则 $(0,f(0))$ 为 $f(x)$ 的拐点
     figures: []
 - number: 2
   section: choice
@@ -138,8 +138,7 @@ questions:
       设 $A$ 为 $3$ 阶矩阵，满足 $|A-E|=|A+E|=|A-2E|=0$，$f(x)=|A^{-1}-xE|-|A^*|$，则必存在一点 $x_0\in(0,1)$，使得 $y=f(x)$ 在 $(x_0,f(x_0))$ 处的切线\ExamSelection
   choices:
   - label: A
-    text: |-
-      平行于直线 $y=\dfrac{1}{2}$
+    text: 平行于直线 $y=2x$
     figures: []
   - label: B
     text: |-
@@ -183,19 +182,19 @@ questions:
   choices:
   - label: A
     text: |-
-      $y_\alpha y_{1-\alpha/2}=1$
+      $y_\alpha y_{1-\frac{\alpha}{2}}=1$
     figures: []
   - label: B
     text: |-
-      $y_\alpha y_{\alpha/2}=1$
+      $y_\alpha y_{\frac{\alpha}{2}}=1$
     figures: []
   - label: C
     text: |-
-      $y_{\alpha/2}y_{1-\alpha/2}=1$
+      $y_{\frac{\alpha}{2}}y_{1-\frac{\alpha}{2}}=1$
     figures: []
   - label: D
     text: |-
-      $y_{\alpha/2}y_{1-\alpha}=1$
+      $y_{\frac{\alpha}{2}}y_{1-\alpha}=1$
     figures: []
 - number: 10
   section: choice
@@ -261,7 +260,7 @@ questions:
   points: 10
   stem:
     text: |-
-      设曲线 $y=y(x)(x\geq 0)$ 是第一象限的一条凸曲线，曲线上点 $(0,1)$ 处的切线方程为 $y=x+1$，其上任一点 $P(x,y)$ 处的切线和 $y$ 轴以及曲线 $y=y(x)$ 围成图形的面积等于 $\int_0^x t^2[y(t)+1]\,\mathrm{d}t$。求该曲线的方程。
+      设曲线 $y=y(x)(x\geq 0)$ 是第一象限的一条凸曲线，曲线上点 $(0,1)$ 处的切线方程为 $y=x+1$，其上任一点 $P(x,y)$ 处的切线和 $y$ 轴以及曲线 $y=y(x)$ 围成图形的面积等于 $\int_0^x t^2[y'(t)+1]\,\mathrm{d}t$。求该曲线的方程。
 - number: 18
   section: solution
   points: 12
@@ -279,7 +278,7 @@ questions:
   points: 12
   stem:
     text: |-
-      曲线 $x^{\dfrac{2}{3}}+y^{\dfrac{2}{3}}=1$（$x>0,y>0$）上任意一点处的切线在两坐标轴上的截距之和为 $l$，试求 $l$ 的最大值。
+      曲线 $x^{\dfrac{2}{3}}+y^{\dfrac{2}{3}}=1$（$x>0,y>0$）上任意一点处的切线在两坐标轴上的截距之和为 $l$，试求 $l$ 的最小值。
 - number: 21
   section: solution
   points: 12

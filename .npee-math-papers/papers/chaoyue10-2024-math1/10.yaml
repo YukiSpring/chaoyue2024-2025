@@ -4,7 +4,7 @@ paper:
   year: 2024
   subject: math1
   paper_no: 10
-content_hash: 8e7c97480c3d52cf8267b7f6b11f99ccb01826dd2a376e7561e19ddf9888f97b
+content_hash: c4579a3f0070d21d3ecb923724c72b22fb8b4a80b08c14a92f440954d6c552f3
 questions:
 - number: 1
   section: choice
@@ -299,6 +299,6 @@ questions:
   subparts:
   - text: 求 $Z$ 的概率密度 $f(x)$。
   - text: |-
-      设 $Z_1,Z_2,\cdots,Z_n$ 为来自总体 $Z$ 的简单随机样本，求 $\sigma^2$ 的极大似然估计量 $\hat\sigma^2$。
+      设 $Z_1,Z_2,\cdots,Z_n$ 为来自总体 $Z$ 的简单随机样本，求 $\sigma^2$ 的极大似然估计量 $\widehat{\sigma^2}$。
   - text: |-
-      求 $E(\hat\sigma^2)$ 和 $D(\hat\sigma^2)$。
+      求 $E(\widehat{\sigma^2})$ 和 $D(\widehat{\sigma^2})$。

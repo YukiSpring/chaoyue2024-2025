@@ -206,16 +206,17 @@ def check_text(text: str, field: str = "text") -> list[TexIssue]:
         if not _is_known_command(word):
             continue
         if count >= 2 and count % 2 == 0:
+            bs = "\\"
             if word.lower() in ROW_LEVEL_COMMANDS:
                 # 行级命令（hline/vdots 类）必须跟在行分隔之后：偶数补一个。
                 detail = (
-                    f"`{'\\\\' * count}{word}` 缺少行分隔，编译会报 Misplaced \\noalign；"
-                    f"应为 `{'\\\\' * (count + 1)}{word}`"
+                    f"`{bs * count}{word}` 缺少行分隔，编译会报 Misplaced \\noalign；"
+                    f"应为 `{bs * (count + 1)}{word}`"
                 )
             else:
                 detail = (
-                    f"`{'\\\\' * count}{word}` 会渲染为换行后的字面文本 {word}；"
-                    f"应为 `{'\\\\' * (count - 1)}{word}`"
+                    f"`{bs * count}{word}` 会渲染为换行后的字面文本 {word}；"
+                    f"应为 `{bs * (count - 1)}{word}`"
                 )
             issues.append(
                 TexIssue(
@@ -359,6 +360,7 @@ def check_alignment_runs(text: str, field: str = "text") -> list[TexIssue]:
             if count < 2 or count % 2 == 1:
                 continue
             absolute = offset + match.start()
+            bs = "\\"
             if word.lower() in ROW_LEVEL_COMMANDS:
                 issues.append(
                     TexIssue(
@@ -366,8 +368,8 @@ def check_alignment_runs(text: str, field: str = "text") -> list[TexIssue]:
                         field=field,
                         snippet=_context(text, absolute, offset + match.end()),
                         detail=(
-                            f"对齐环境内 `{'\\\\' * count}{word}` 缺少行分隔；"
-                            f"应为 `{'\\\\' * (count + 1)}{word}`，否则编译报 Misplaced \\noalign"
+                            f"对齐环境内 `{bs * count}{word}` 缺少行分隔；"
+                            f"应为 `{bs * (count + 1)}{word}`，否则编译报 Misplaced \\noalign"
                         ),
                         position=absolute,
                     )
@@ -379,8 +381,8 @@ def check_alignment_runs(text: str, field: str = "text") -> list[TexIssue]:
                         field=field,
                         snippet=_context(text, absolute, offset + match.end()),
                         detail=(
-                            f"对齐环境内 `{'\\\\' * count}{word}` 会渲染为换行后的字面文本；"
-                            f"应为 `{'\\\\' * (count - 1)}{word}`"
+                            f"对齐环境内 `{bs * count}{word}` 会渲染为换行后的字面文本；"
+                            f"应为 `{bs * (count - 1)}{word}`"
                         ),
                         position=absolute,
                     )

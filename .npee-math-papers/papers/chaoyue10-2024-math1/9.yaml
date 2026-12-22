@@ -230,7 +230,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设二元函数 $u(x,y)$ 具有二阶连续偏导数，且 $\mathrm{d}u=\dfrac{ax^2y\,\mathrm{d}y-xy^b\,\mathrm{d}x}{x^3+y^4}\ (x>0,y>0)$，则 $(a,b)=\ExamBlank$。
+      设二元函数 $u(x,y)$ 具有二阶连续偏导数，且 $\mathrm{d}u=\dfrac{ax^2y\,\mathrm{d}y-xy^b\,\mathrm{d}x}{x^4+y^4}\ (x>0,y>0)$，则 $(a,b)=\ExamBlank$。
 - number: 15
   section: fill
   points: 5
@@ -295,5 +295,5 @@ questions:
   - text: |-
       若 $\alpha$ 已知，求未知参数 $\beta$ 的极大似然估计量 $\hat{\beta}_L$。
   - text: |-
-      求 $E(X\hat{\beta}_L)$。
-content_hash: b5bee5aae815ffdc43a083b0b0a261c2fa7ddbfc161aef54ccb7910f2d5029f2
+      求 $E(X_1^\alpha\hat{\beta}_L)$。
+content_hash: d5eb72a57c9717775193d19ee50f3e05f6a286fcfd48052ab3e946be97d99b7e

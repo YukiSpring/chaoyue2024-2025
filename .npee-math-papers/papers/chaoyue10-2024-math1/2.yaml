@@ -240,7 +240,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $A$ 是 $4$ 阶实矩阵，$(A+3E)x=0$ 的基础解系为 $\alpha_1,\alpha_2$，$(A-E)x=0$ 的基础解系为 $\alpha_1$，则 $r(A^2+2A-3E)=$\ExamBlank。
+      设 $A$ 是 $4$ 阶实矩阵，$(A+3E)x=0$ 的基础解系为 $\alpha_1,\alpha_2$，$(A-E)x=0$ 的基础解系为 $\alpha_3$，则 $r(A^2+2A-3E)=$\ExamBlank。
 - number: 16
   section: fill
   points: 5
@@ -299,4 +299,4 @@ questions:
   - text: 求 $Z$ 的概率密度 $f_Z(z)$；
   - text: |-
       若 $\theta$ 未知，设 $Z_1,Z_2,\cdots,Z_n$ 为来自总体 $Z$ 的简单随机样本，求 $\theta$ 的最大似然估计量 $\hat{\theta}$。
-content_hash: fc2e75d4461df8c72f49d6fc4f3decb8dd7721b829a2fa674c99dc20770b8a4b
+content_hash: 63779e137cc44d80160a26a12065c62ea8293e07cb43c9fe01330d581d4829c4

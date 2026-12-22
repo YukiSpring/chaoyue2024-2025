@@ -1383,7 +1383,15 @@
 % wording is deliberately a document-level token; this package only supplies
 % level mapping, state sampling and placement.  The star is Unicode text so
 % the mark remains searchable and does not introduce a Dingbats dependency.
-\newfontfamily\NPEESecurityStarFace{Arial Unicode MS}
+\IfFontExistsTF{Arial Unicode MS}{%
+  \newfontfamily\NPEESecurityStarFace{Arial Unicode MS}%
+}{%
+  \IfFontExistsTF{Segoe UI Symbol}{%
+    \newfontfamily\NPEESecurityStarFace{Segoe UI Symbol}%
+  }{%
+    \newfontfamily\NPEESecurityStarFace{SimSun}%
+  }%
+}
 \newcommand{\NPEESecurityStar}{{\NPEESecurityStarFace ★}}
 
 \newcommand{\NPEEConfidentialMarkText}{}

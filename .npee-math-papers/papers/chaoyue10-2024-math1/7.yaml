@@ -57,7 +57,7 @@ questions:
     figures: []
   - label: B
     text: |-
-      若 $\lim_{x\to+\infty}f'(x)$ 存在，则 $\lim_{x\to+\infty}f(x)$ 存在
+      若 $\lim_{x\to+\infty}f''(x)$ 存在，则 $\lim_{x\to+\infty}f(x)$ 存在
     figures: []
   - label: C
     text: |-
@@ -302,4 +302,4 @@ questions:
   stem:
     text: |-
       设每次试验成功的概率为 $p(0<p<1)$，重复独立地进行实验，$X$ 表示第二次成功时试验的次数，$X_1,X_2,\cdots,X_n$ 表示总体 $X$ 的一个简单随机样本，求未知参数 $p$ 的矩估计量和极大似然估计量。
-content_hash: f7229798f37684f3d59261d10cc962227f4f439d7548e125bb8b16c8b41f9b96
+content_hash: b91018892e041e581051a9f41ecfc13fdf35cec9cb419f45b56406feddae5c40

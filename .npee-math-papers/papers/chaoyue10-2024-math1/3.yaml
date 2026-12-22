@@ -126,7 +126,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $\alpha_1,\alpha_2,\alpha_3$ 是齐次方程组 $A_mx=0$ 的基础解系，$\beta_i$ 是非齐次方程组 $Ax=\alpha_i$ 的特解，$i=1,2,3$，则\ExamSelection。
+      设 $\alpha_1,\alpha_2,\alpha_3$ 是齐次方程组 $A_nx=0$ 的基础解系，$\beta_i$ 是非齐次方程组 $Ax=\alpha_i$ 的特解，$i=1,2,3$，则\ExamSelection。
   choices:
   - label: A
     text: |-
@@ -153,7 +153,7 @@ questions:
   choices:
   - label: A
     text: |-
-      $F(x)=\begin{cases}0,&x<1,\\\dfrac{15x+33}{144},&1\leq x<5,\\1,&x\geq5,\end{cases}$
+      $F(x)=\begin{cases}0,&x\leq 1,\\\dfrac{x+3}{12},&1<x<5,\\1,&x\geq5,\end{cases}$
     figures: []
   - label: B
     text: |-
@@ -224,7 +224,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设 $f(x)=\dfrac{1}{x+\sqrt{1+x^2}}$，其反函数记作 $f^{-1}(x)$，则 $\int_0^{+\infty}f^{-1}(x)\,\mathrm{d}x=$\ExamBlank。
+      设 $f(x)=\dfrac{1}{x+\sqrt{1+x^2}}$，其反函数记作 $f^{-1}(x)$，则 $\int_{\sqrt{2}-1}^{1}f^{-1}(x)\,\mathrm{d}x=$\ExamBlank。
 - number: 13
   section: fill
   points: 5
@@ -295,4 +295,4 @@ questions:
   - text: 求 $Y$ 的分布函数 $F_Y(y)$ 及概率密度 $f_Y(y)$；
   - text: |-
       求 $\mathrm{E}Y$ 和 $\mathrm{D}Y$。
-content_hash: 2dae8120014bbbce6be553dfc07c2bf7e19512f1a344765b4188d72da5b14afc
+content_hash: 635e371c47541ee911572e67fdc7d36c63fc6632a450643eeba4b9b0f390f751

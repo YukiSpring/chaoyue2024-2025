@@ -4,7 +4,7 @@ paper:
   year: 2024
   subject: math1
   paper_no: 4
-content_hash: 784896b4c5238c458c2a26701f29eadaea9243f5ca9e0a6caebbeb92381ec95b
+content_hash: 1b56dee3baaf84d13039d069e0807cf2585a4a3e62564f4fed36d5060a68343d
 questions:
 - number: 1
   section: choice
@@ -179,7 +179,7 @@ questions:
   points: 5
   stem:
     text: |-
-      设总体 $X\sim N(0,\pi)$，$X_1,X_2,\cdots,X_n$ 为来自总体 $X$ 的样本，以 $|X_i|$ 为半径作圆，所得各圆的面积和记为 $S$，则由中心极限定理知 $S$ 近似服从\ExamSelection。
+      设总体 $X\sim N(0,\pi)$，$X_1,X_2,\cdots,X_{100}$ 为来自总体 $X$ 的样本，以 $|X_i|$ 为半径作圆，所得各圆的面积和记为 $S$，则由中心极限定理知 $S$ 近似服从\ExamSelection。
   choices:
   - label: A
     text: |-
